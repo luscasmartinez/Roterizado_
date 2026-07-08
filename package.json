@@ -1,0 +1,24 @@
+{
+  "name": "roterizado-kml-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma Next.js para visualizar rotas KML com filtros encadeados e mapa Leaflet.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@tmcw/togeojson": "^7.1.2",
+    "@xmldom/xmldom": "^0.9.8",
+    "leaflet": "^1.9.4",
+    "next": "^14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-leaflet": "^4.2.1"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}

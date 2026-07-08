@@ -1,0 +1,44 @@
+:root {
+  --c-blue:        #111799;
+  --c-turquoise:   #17E3CB;
+  --c-gray-dark:   #44495C;
+  --c-black:       #191B23;
+  --c-gray-light:  #E2E5F0;
+  --c-surface:     #ffffff;
+  --c-border:      #c2c7d8;
+  --shadow-card:   0 4px 18px rgba(17, 23, 153, 0.10);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #__next {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--c-gray-light);
+  color: var(--c-black);
+  font-family: 'Poppins', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* -------------------------------------------------------
+   Labels injetados via L.divIcon (não passam pelo scoped CSS)
+   ------------------------------------------------------- */
+.route-point-label {
+  background: var(--c-surface);
+  color: var(--c-black);
+  border: 1.5px solid var(--c-border);
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+  pointer-events: none;
+  font-family: 'Poppins', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
